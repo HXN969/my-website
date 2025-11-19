@@ -70,12 +70,12 @@ export default function Home() {
             <p className="text-gray-600">
               想要合作或交流？欢迎通过联系页面与我取得联系
             </p>
-            <Link
-              to="/about"
-              className="text-indigo-600 hover:text-indigo-800 font-medium mt-4 inline-block"
-            >
-              了解更多 →
-            </Link>
+              <Link
+                to="/about"
+                className="text-indigo-600 hover:text-indigo-800 font-medium mt-4 inline-block"
+              >
+                联系我 →
+              </Link>
           </div>
         </div>
       </div>
